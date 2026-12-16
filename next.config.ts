@@ -2,12 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
-<<<<<<< HEAD
-=======
   experimental: {
     agentFeedback: true,
   },
->>>>>>> origin/main
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
