@@ -182,7 +182,7 @@ export default function ConsoleLayout({
           title={collapsed ? "Expand sidebar" : "Collapse sidebar"}
           aria-label={collapsed ? "Expand sidebar" : "Collapse sidebar"}
           aria-expanded={!collapsed}
-          className="absolute -right-8.5 top-2.5  z-50 flex h-7 w-7 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-600 shadow-sm transition-colors hover:bg-slate-100"
+          className="absolute -right-7.5 top-6 z-50 flex h-7 w-7 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-600 shadow-sm transition-colors hover:bg-slate-100"
         >
           {collapsed ? (
             <PanelLeftOpen className="h-4 w-4" />
@@ -223,7 +223,7 @@ export default function ConsoleLayout({
             >
               <Menu className="h-4 w-4" />
             </button>
-      
+            <span className="hidden text-slate-400 sm:inline">Staff Console</span>
             <span className="hidden text-slate-300 sm:inline">&gt;</span>
             <span className="truncate font-semibold text-[#010066]">
               {pathname === "/"
